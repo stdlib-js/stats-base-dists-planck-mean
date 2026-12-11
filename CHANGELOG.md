@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`2e4f775`](https://github.com/stdlib-js/stdlib/commit/2e4f77545e7009e8ed6e0e833acb5cc413328be8) - **refactor:** use `constants/float64/nan` in `stats/base/dists/planck/mean` [(#17361)](https://github.com/stdlib-js/stdlib/pull/17361) _(by Razeen Shaheed)_
 -   [`0c1845c`](https://github.com/stdlib-js/stdlib/commit/0c1845cb7edc3bc95b2fe274c7732e8cba867931) - **test:** migrate `stats/base/dists/planck/mean` to ULP-based assertions [(#15682)](https://github.com/stdlib-js/stdlib/pull/15682) _(by Devansh Patel)_
 -   [`8975f00`](https://github.com/stdlib-js/stdlib/commit/8975f00a25cb5ce66c932529659354ae5d8454dd) - **docs:** update descriptions [(#13219)](https://github.com/stdlib-js/stdlib/pull/13219) _(by Philipp Burckhardt)_
 -   [`ca49ceb`](https://github.com/stdlib-js/stdlib/commit/ca49ceb1e17979e0ecb77bc50dedd14b7515b46f) - **refactor:** rename internal variable [(#13167)](https://github.com/stdlib-js/stdlib/pull/13167) _(by Philipp Burckhardt)_
@@ -29,11 +30,12 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Devansh Patel
 -   Philipp Burckhardt
+-   Razeen Shaheed
 
 </section>
 
